@@ -7,6 +7,8 @@
 * Users shall be able to log out.
 * If a user enters wrong email or password, "incorrect password" error shall be thrown.
 * If a user forgets their password, they can click "forget your password" to get their password to their email.
+* When "forget your password" is clicked, an email will be sent that contains instructions.
+* The user shall be able to change their password after email verification.
 * When the user registers, they will be redirected to home page.
 * The username shall be created after registration.
 * The username shall be closed to change.

@@ -11,9 +11,9 @@
 * The user shall be able to change their password with email verification and typed new password twice.
 * When the user registers, they will be redirected to home page.
 * The username shall be created after registration.
-* The username shall be closed to change.
+* The username shall be unique.
 * The users shall be able to upload their profile picture.
-* The users shall be able to type their info on their profile.
+* The users shall be able to add info on their profile.
 * Users shall be able to save their stories of a location that they have.
 * Users shall be able to publish their stories of a location that they have.
 * All story posts shall contain a username, title, content, location, and date information.

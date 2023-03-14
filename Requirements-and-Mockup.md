@@ -1,3 +1,6 @@
+# Mockup
+### The mockup can be reached via: https://www.figma.com/file/yHckhOPGsYt6K2jYYHfdQY/SWE573?node-id=13%3A30964&t=hYdYg5sM7XuhzK5C-1
+
 # Requirements
 
 1. The software shall be a web application.

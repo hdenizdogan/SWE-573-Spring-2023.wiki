@@ -1,6 +1,6 @@
 # Requirements
 
-1. The software shall be accessible via web browser.
+1. The software shall be a web application.
 2. Users have to log in in order to see the content of the software.
 3. Users shall be able to sign up with their email.
 4. Users shall be able to log in.

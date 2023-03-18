@@ -1,5 +1,5 @@
 # Mockup
-### The mockup can be reached via: https://www.figma.com/file/yHckhOPGsYt6K2jYYHfdQY/SWE573?node-id=13%3A30964&t=hYdYg5sM7XuhzK5C-1
+The mockup can be reached via: https://www.figma.com/file/yHckhOPGsYt6K2jYYHfdQY/SWE573?node-id=13%3A30964&t=hYdYg5sM7XuhzK5C-1
 
 ### Signup
 ![image](https://user-images.githubusercontent.com/83790733/226104638-1a7037eb-7f63-4ecc-9436-ac64989582be.png)

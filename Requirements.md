@@ -45,9 +45,9 @@ R19. Users shall be able to add photos to their shared stories.
 
 R20. Users shall be able to add labels to their shared stories.
 
-R21. Users shall enter the location of the story that they have shared.
+R21. Users shall enter the location(up to 2) of the story that they have shared.
 
-R22. Users shall enter the date of the story that they have shared.
+R22. Users shall enter the date(single,start/end date or decade) of the story that they have shared.
 ## Story
 R23. Users shall be able to favorite other users’ stories.
 

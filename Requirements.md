@@ -49,7 +49,7 @@ R21. Users shall enter the location(up to 2) of the story that they have shared.
 
 R22. Users shall enter the date(single,start/end date or decade) of the story that they have shared.
 ## Story
-R23. Users shall be able to favorite other users’ stories.
+R23. Users shall be able to like other users’ stories.
 
 R24. Users shall be able to comment on shared stories of other users.
 

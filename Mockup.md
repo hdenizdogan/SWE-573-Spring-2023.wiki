@@ -8,11 +8,11 @@ The mockup can be reached via: https://www.figma.com/file/yHckhOPGsYt6K2jYYHfdQY
 ### Home Page
 ![image](https://user-images.githubusercontent.com/83790733/226104684-df134e42-306f-4ae5-a46f-5d402d51446b.png)
 ### Enter Story
-![image](https://user-images.githubusercontent.com/83790733/226104723-a1c7e0f0-2331-44d4-84db-d6d6b05df1fd.png)
+![image](https://user-images.githubusercontent.com/83790733/226672564-40268aa0-c8ee-4d59-b0f6-e32ee8738ffc.png)
 ### Story
 ![image](https://user-images.githubusercontent.com/83790733/226104749-89403461-88d4-4e43-8615-37a5257aa655.png)
 ### Search
-![image](https://user-images.githubusercontent.com/83790733/226104800-7d5334a8-2805-44e5-9a0c-0ef04c6446ce.png)
+![image](https://user-images.githubusercontent.com/83790733/226672055-75c03bf1-8351-4f61-ad32-e81665d0b679.png)
 ### Profile Page
 ![image](https://user-images.githubusercontent.com/83790733/226104859-f68bc421-e5c2-4beb-9cac-741428104b21.png)
 ### Other Profile Page
